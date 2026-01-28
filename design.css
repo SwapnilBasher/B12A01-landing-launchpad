@@ -229,6 +229,74 @@ nav button{
     object-fit: cover;
 }
 
+/* Let's Get in Touch section styles */
+
+.touch{
+    display: flex;
+    gap: 115px;
+    margin-top: 100px;
+    padding: 70px 0px;
+}
+
+.touch h1{
+    font-weight: 700;
+    font-size: 97px;
+    color: rgba(0, 0, 0, 1);
+}
+
+.customer-data{
+    width: 500px;
+    height: 500px;
+}
+
+.customer-data label{
+    width: 500px;
+    height: 30px;
+    font-size: 18px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 1); 
+}
+
+.customer-data input{
+    width: 500px;
+    height: 70px;
+    border: 1px solid rgba(200, 200, 200, 1); 
+    border-radius: 10px;
+    margin-top: 8px;
+    margin-bottom: 24px;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1); 
+}
+
+.customer-data textarea{
+    width: 500px;
+    height: 150px;
+    border: 1px solid rgba(200, 200, 200, 1); 
+    border-radius: 10px;
+    margin-top: 8px;
+    margin-bottom: 24px;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+}
+
+.customer-data button{
+    width: 500px;
+    height: 62px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #FFFFFF; 
+    padding: 19px 200px; 
+    border-radius: 10px; 
+    background-color: rgba(78, 71, 255, 1);
+    border: none; 
+    text-align: center; 
+    /* margin-bottom: 100px; */
+}   
+
 
 
 
